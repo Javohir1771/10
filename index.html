@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body>
+
+  <body id="body" class="bg-white text-black transition duration-300">
+    <div class="max-w-[750px] mx-auto" id="container">
+      <h1 class="text-center text-[26px] font-bold mt-6">TODO LIST</h1>
+  
+      <form onsubmit="event.preventDefault()" class="text-center my-4 flex justify-center items-center gap-2">
+        <input id="search" type="text" class="w-[595px] border border-[#6C63FF] px-4 py-3 rounded-md"
+          placeholder="Search note">
+        <button id="send" class="bg-[#6C63FF] text-white rounded-md p-[10px]">SEND</button>
+        <button id="darkmod" class="bg-[#6C63FF] rounded-md p-2">
+          <img id="icon" src="./Vector.svg" alt="moon" width="24">
+        </button>
+      </form>
+  
+      <div id="list" class="space-y-4 mt-8 px-4 group"></div>
+    </div>
+  
+
+    <script src="./script.js"></script>
+
+  </body>
+
+</html>
